@@ -1,0 +1,28 @@
+# Dependencies & build output
+node_modules/
+dist/
+out/
+*.tsbuildinfo
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Prisma generated client
+**/generated/prisma/
+
+# Temporary worker execution files
+worker/code/
+
+# Auto-generated editor/agent skill directories
+**/.agents/
+**/.claude/
+**/.codex/
+**/.cursor/
+**/.gemini/
+**/.opencode/
+**/.windsurf/
+
+# OS & IDE files
+.DS_Store
+.idea/
